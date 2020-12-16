@@ -8,7 +8,7 @@ The UI components seen on the main `Discover` view are not all declared by the `
 
 ### Components Declared by the `TabBarViewController`
 
-The `TabBarViewController` declares the `Discover`, `For You`, `My Events`, and `My Profile` tabs found at the bottom of the `Discover` view. It does this in the `setUpViewControllers()` function by using the `makeNavVC()` helper function to create a navigation controller for each of the four tabs. It then assigns each of the navigation controllers to the `viewControllers` of the `TabBarViewController`, including the `discoverNavVC` for the `EventsDiscoveryController`.
+The `TabBarViewController` declares the `Discover`, `For You`, `My Events`, and `My Profile` tabs found at the bottom of the `Discover` view. It does this in the `setUpViewControllers()` function by using the `makeNavVC()` helper function to create a navigation controller for each of the four tabs. It then assigns each of the navigation controllers to the `viewControllers` of the `TabBarViewController`, including the `discoverNavVC` (the root navigation controller for the `EventsDiscoveryController`).
 
 ### Components Declared by the `discoverNavVC`
 
