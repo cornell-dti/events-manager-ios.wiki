@@ -7,6 +7,6 @@ The `Discover` view has a few main components. It has a main view controller, ca
 ### Components Declared by the `TabBarViewController`
 The `TabBarViewController` declares the `Discover`, `For You`, `My Events`, and `My Profile` tabs found at the bottom of the `Discover` view. It does this in the `setUpViewControllers()` function by using the `makeNavVC()` helper function to create a navigation controller for each of the four tabs. It then assigns each of the navigation controllers to the `viewControllers` of the `TabBarViewController`, including the `discoverNavVC` for the `EventsDiscoveryController`.
 ### Components Declared by the `discoverNavVC`
-The `discoverNavVC` sets its title and tab bar item attributes in the `makeNavVC()` function where it is created. It sets the image for the tab bar, which is found in the `Assets.xcassets` file, and its title as the `NSLocalized` string "discover". The NSLocalized strings are found in the `Localizable.strings` file.   
+The `discoverNavVC` sets its title and tab bar item attributes in the `makeNavVC()` function where it is created. It sets the image for the tab bar, which is found in the `Assets.xcassets` file, and its title as the `NSLocalized` string `"discover"`. The NSLocalized strings are found in the `Localizable.strings` file.   
 ### Components Declared by the `EventsDiscoveryController`
 The `EventsDiscoveryController` declares all other attributes of the `Discover` view.
