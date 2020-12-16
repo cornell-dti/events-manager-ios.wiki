@@ -12,8 +12,8 @@ The `TabBarViewController` declares the `Discover`, `For You`, `My Events`, and 
 
 ### Components Declared by the `discoverNavVC`
 
-The `discoverNavVC` sets its title and tab bar item attributes in the `makeNavVC()` function where it is created. It sets the image for the tab bar, which is found in the `Assets.xcassets` file, and its title as the `NSLocalizedString` `"discover"`. The `NSLocalizedString`s are found in the `Localizable.strings` file.   
+The `discoverNavVC` sets its title and tab bar item attributes in the `makeNavVC()` function where it is created. It sets the image for the tab bar, which is found in the `Assets.xcassets` file, and its title as the `NSLocalizedString` `"discover"`. The `NSLocalizedString`'s are found in the `Localizable.strings` file.   
 
 ### Components Declared by the `EventsDiscoveryController`
 
-The `EventsDiscoveryController` declares all other attributes of the `Discover` view.
+The `EventsDiscoveryController` declares all other attributes of the `Discover` view. It declares a `tableView` with four sections to implement the rest of the `Discover` view. The four sections are the four sections seen in the `Discover` view, namely the `POPULAR`, `TODAY'S EVENTS`, `TOMORROW'S EVENTS`, and `SEE ALL >` sections. Each of these titles are set as the headers and/or footers of each section, and the `SEE MORE` buttons and the `*updated Sundays!` are also prt of the section headers/footers. The `viewDidLoad()` function calls the `preloadCells()` and setup()` helper functions. The `preloadCells()` helper function sets up all the cells with event data for each of the `tableView` sections. The `setup()` helper function sets up the search bar at the top of the `Discover` view, registers some views created for cutom `tableView` cells from other files to the `tableView`, and sets some layout and other attributes for the `tableView`. 
