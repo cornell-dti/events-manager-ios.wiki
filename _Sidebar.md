@@ -1,2 +1,3 @@
 - [Home](./Home)
 - [Design Document](./Design-Document)
+    - [Events Discovery View Controller](./Events-Discovery-View-Controller)
