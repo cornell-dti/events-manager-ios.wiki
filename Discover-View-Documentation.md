@@ -12,7 +12,7 @@ The `TabBarViewController` declares the `Discover`, `For You`, `My Events`, and 
 
 ### Components Declared by the `discoverNavVC`
 
-The `discoverNavVC` sets its title and tab bar item attributes in the `makeNavVC()` function where it is created. It sets the image for the tab bar, which is found in the `Assets.xcassets` file, and its title as the `NSLocalizedString` `"discover"`. The `NSLocalizedString`'s are found in the `Localizable.strings` file.   
+The `discoverNavVC` sets its title and tab bar item attributes in the `makeNavVC()` function where it is created. It sets the image for the tab bar, which is found in the `Assets.xcassets` file, and its title as the `NSLocalizedString` `"discover"` (this means that the word `Discover` shown at the top of the `Discover` view is declared and set by the `discoverNavVC`). The `NSLocalizedString`'s are found in the `Localizable.strings` file.   
 
 ### Components Declared by the `EventsDiscoveryController`
 
